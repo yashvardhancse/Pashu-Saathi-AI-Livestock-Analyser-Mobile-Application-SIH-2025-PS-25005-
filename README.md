@@ -8,7 +8,7 @@
 [![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev)
 [![Dart](https://img.shields.io/badge/Dart-3.x-0175C2?style=for-the-badge&logo=dart&logoColor=white)](https://dart.dev)
 [![Android](https://img.shields.io/badge/Android-Studio-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/studio)
-[![SIH 2025](https://img.shields.io/badge/SIH_2025-PS_25005-FF6B35?style=for-the-badge&logo=data:image/svg+xml;base64,&logoColor=white)](https://sih.gov.in/sih2025PS)
+[![SIH 2025](https://img.shields.io/badge/SIH_2025-PS_25005-FF6B35?style=for-the-badge)](https://sih.gov.in/sih2025PS)
 [![Prototype](https://img.shields.io/badge/Status-Flutter_Prototype-yellow?style=for-the-badge)](.)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
